@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, MapPin } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { motion } from "motion/react";
 import { ContactChannels } from "@/components/contact/contact-channels";
 import { RetroProgress, RetroWindow } from "@/components/contact/retro-window";
